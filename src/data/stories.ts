@@ -20,9 +20,6 @@ export interface Story {
   realImage: string;
   accentColor: string;
   mapPosition: { x: number; y: number };
-  hasCustomPhotoSlots?: boolean;
-  customChildPhotoPath?: string;
-  customParentPhotoPath?: string;
   isUserSubmitted?: boolean;
 }
 
@@ -52,9 +49,6 @@ export const INITIAL_STORIES: Story[] = [
     realImage: assetUrl('images/story-1-real.png'),
     accentColor: '#D9272E',
     mapPosition: { x: 20, y: 45 },
-    hasCustomPhotoSlots: true,
-    customChildPhotoPath: assetUrl('photos/director-story/child.jpg'),
-    customParentPhotoPath: assetUrl('photos/director-story/parent.jpg'),
   },
   {
     id: 'lab-technologist',

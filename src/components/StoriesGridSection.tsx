@@ -1,17 +1,15 @@
-import { ArrowRight, Camera, CheckCircle2, ShieldCheck } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
 import type { Story } from '../data/stories';
 
 interface StoriesGridSectionProps {
   stories: Story[];
   visitedIds: Set<string>;
-  hasUploadedDirectorPhoto: boolean;
   onSelectStory: (storyId: string) => void;
 }
 
 export function StoriesGridSection({
   stories,
   visitedIds,
-  hasUploadedDirectorPhoto,
   onSelectStory,
 }: StoriesGridSectionProps) {
   return (
@@ -29,7 +27,6 @@ export function StoriesGridSection({
         <div className="stories-grid">
           {stories.map((story) => {
             const isVisited = visitedIds.has(story.id);
-            const showPhotoSlotBadge = story.hasCustomPhotoSlots && !hasUploadedDirectorPhoto;
 
             return (
               <article
@@ -62,20 +59,12 @@ export function StoriesGridSection({
                   <div className="story-card-badges">
                     <span className="badge-pill">{story.kpiTag}</span>
 
-                    <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
-                      {showPhotoSlotBadge && (
-                        <span className="badge-pill badge-pill--photo">
-                          <Camera size={13} aria-hidden="true" />
-                          <span>Слот под фото</span>
-                        </span>
-                      )}
-                      {isVisited && (
-                        <span className="badge-pill badge-pill--mint">
-                          <CheckCircle2 size={13} aria-hidden="true" />
-                          <span>Изучено</span>
-                        </span>
-                      )}
-                    </div>
+                    {isVisited && (
+                      <span className="badge-pill badge-pill--mint">
+                        <CheckCircle2 size={13} aria-hidden="true" />
+                        <span>Изучено</span>
+                      </span>
+                    )}
                   </div>
                 </div>
 

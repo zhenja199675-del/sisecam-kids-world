@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { INITIAL_STORIES, type Story } from './data/stories';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
@@ -9,31 +9,10 @@ import { B2BPartnerSection } from './components/B2BPartnerSection';
 import { StoryModal } from './components/StoryModal';
 import { Footer } from './components/Footer';
 
-const STORAGE_KEY_PHOTOS = 'sisecam_director_photos_v1';
-
 export function App() {
   const [stories, setStories] = useState<Story[]>(INITIAL_STORIES);
   const [activeStoryId, setActiveStoryId] = useState<string | null>(null);
   const [visitedIds, setVisitedIds] = useState<Set<string>>(() => new Set());
-  const [customDirectorPhotos, setCustomDirectorPhotos] = useState<{
-    child?: string;
-    parent?: string;
-  }>(() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY_PHOTOS);
-      return saved ? (JSON.parse(saved) as { child?: string; parent?: string }) : {};
-    } catch {
-      return {};
-    }
-  });
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_KEY_PHOTOS, JSON.stringify(customDirectorPhotos));
-    } catch {
-      // Ignore storage quota errors for large local preview uploads
-    }
-  }, [customDirectorPhotos]);
 
   const handleOpenStory = (storyId: string) => {
     setActiveStoryId(storyId);
@@ -43,10 +22,6 @@ export function App() {
       next.add(storyId);
       return next;
     });
-  };
-
-  const handleUpdateDirectorPhoto = (slot: 'child' | 'parent', dataUrl: string) => {
-    setCustomDirectorPhotos((prev) => ({ ...prev, [slot]: dataUrl }));
   };
 
   const handleAddStory = (newStory: Story) => {
@@ -59,9 +34,6 @@ export function App() {
   };
 
   const coreVisitedCount = INITIAL_STORIES.filter((s) => visitedIds.has(s.id)).length;
-  const hasUploadedDirectorPhoto = Boolean(
-    customDirectorPhotos.child || customDirectorPhotos.parent
-  );
 
   return (
     <>
@@ -77,7 +49,6 @@ export function App() {
         <StoriesGridSection
           stories={stories}
           visitedIds={visitedIds}
-          hasUploadedDirectorPhoto={hasUploadedDirectorPhoto}
           onSelectStory={handleOpenStory}
         />
         <ProductionLabSection />
@@ -89,8 +60,6 @@ export function App() {
       <StoryModal
         stories={stories}
         activeStoryId={activeStoryId}
-        customDirectorPhotos={customDirectorPhotos}
-        onUpdateDirectorPhoto={handleUpdateDirectorPhoto}
         onSelectStory={handleOpenStory}
         onClose={() => setActiveStoryId(null)}
       />

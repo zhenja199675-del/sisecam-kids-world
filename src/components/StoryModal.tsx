@@ -2,13 +2,10 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, ArrowRight, Building2, ShieldCheck, Sparkles, X } from 'lucide-react';
 import type { Story } from '../data/stories';
 import { BeforeAfterSlider } from './BeforeAfterSlider';
-import { PhotoSlot } from './PhotoSlot';
 
 interface StoryModalProps {
   stories: Story[];
   activeStoryId: string | null;
-  customDirectorPhotos: { child?: string; parent?: string };
-  onUpdateDirectorPhoto: (slot: 'child' | 'parent', dataUrl: string) => void;
   onSelectStory: (storyId: string) => void;
   onClose: () => void;
 }
@@ -16,8 +13,6 @@ interface StoryModalProps {
 export function StoryModal({
   stories,
   activeStoryId,
-  customDirectorPhotos,
-  onUpdateDirectorPhoto,
   onSelectStory,
   onClose,
 }: StoryModalProps) {
@@ -138,16 +133,6 @@ export function StoryModal({
 
             <p className="modal-quote-hand">{story.childQuote}</p>
             <p className="modal-body-text">{story.childStory}</p>
-
-            {story.hasCustomPhotoSlots && story.customChildPhotoPath && (
-              <PhotoSlot
-                label={`Реальное фото: ${story.childName}`}
-                defaultPath={story.customChildPhotoPath}
-                fileHint="public/photos/director-story/child.jpg"
-                customUrl={customDirectorPhotos.child}
-                onSelectCustom={(dataUrl) => onUpdateDirectorPhoto('child', dataUrl)}
-              />
-            )}
           </section>
 
           <section
@@ -181,16 +166,6 @@ export function StoryModal({
               <strong>Факт о производстве стеклотары</strong>
               <span>{story.funFact}</span>
             </div>
-
-            {story.hasCustomPhotoSlots && story.customParentPhotoPath && (
-              <PhotoSlot
-                label={`Реальное фото: ${story.parentName} (${story.parentRole})`}
-                defaultPath={story.customParentPhotoPath}
-                fileHint="public/photos/director-story/parent.jpg"
-                customUrl={customDirectorPhotos.parent}
-                onSelectCustom={(dataUrl) => onUpdateDirectorPhoto('parent', dataUrl)}
-              />
-            )}
           </section>
         </div>
 

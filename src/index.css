@@ -755,12 +755,6 @@ section[id] {
   color: #1c5b3e;
 }
 
-.badge-pill--photo {
-  background: #fff5d6;
-  border-color: var(--crayon-yellow);
-  color: #6b4f00;
-}
-
 .story-card-body {
   display: flex;
   flex-direction: column;
@@ -1086,83 +1080,6 @@ section[id] {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin-bottom: 4px;
-}
-
-/* PhotoSlot */
-.photo-slot {
-  margin-top: 14px;
-  border: 1.5px dashed var(--brand-blue);
-  border-radius: 14px;
-  padding: 12px;
-  background: var(--surface-bg);
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.photo-slot.has-image {
-  border-style: solid;
-  border-color: var(--border-subtle);
-  background: var(--surface-white);
-}
-
-.photo-slot-thumb {
-  width: 76px;
-  height: 76px;
-  border-radius: 12px;
-  object-fit: cover;
-  border: 1px solid var(--border-subtle);
-  flex-shrink: 0;
-}
-
-.photo-slot-placeholder {
-  width: 76px;
-  height: 76px;
-  border-radius: 12px;
-  background: var(--glass-ice);
-  border: 1px dashed var(--brand-blue);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--brand-blue);
-  flex-shrink: 0;
-}
-
-.photo-slot-meta {
-  flex: 1;
-  min-width: 0;
-}
-
-.photo-slot-title {
-  font-size: 0.85rem;
-  font-weight: 800;
-  margin: 0 0 2px;
-}
-
-.photo-slot-hint {
-  font-size: 0.75rem;
-  color: var(--ink-muted);
-  margin: 0 0 8px;
-  word-break: break-word;
-}
-
-.photo-slot-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 11px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--brand-blue);
-  background: var(--surface-white);
-  color: var(--brand-blue);
-  font-size: 0.75rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.photo-slot-btn:hover {
-  background: var(--brand-blue);
-  color: var(--surface-white);
 }
 
 .modal-footer-nav {
@@ -1829,17 +1746,6 @@ section[id] {
 
   .modal-quote-hand {
     font-size: 1.38rem;
-  }
-
-  .photo-slot {
-    padding: 10px;
-    gap: 10px;
-  }
-
-  .photo-slot-thumb,
-  .photo-slot-placeholder {
-    width: 60px;
-    height: 60px;
   }
 
   .modal-footer-nav {
