@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <linearGradient id="fireGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4D35E" />
+      <stop offset="60%" stop-color="#FF8C42" />
+      <stop offset="100%" stop-color="#D9272E" />
+    </linearGradient>
+    <linearGradient id="sheetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#BEE3F8" />
+      <stop offset="100%" stop-color="#0B559C" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#F5F3ED" />
+
+  <!-- Crayon floor & background stars -->
+  <g filter="url(#crayon)">
+    <rect x="60" y="720" width="1080" height="110" rx="30" fill="#E3EDF7" />
+    <path d="M165 140 L177 166 L205 170 L185 188 L190 215 L165 201 L140 215 L145 188 L125 170 L153 166 Z" fill="#F4D35E" stroke="#18222C" stroke-width="3.5" />
+    <path d="M1030 125 L1042 151 L1070 155 L1050 173 L1055 200 L1030 186 L1005 200 L1010 173 L990 155 L1018 151 Z" fill="#F4D35E" stroke="#18222C" stroke-width="3.5" />
+  </g>
+
+  <!-- Big Smiling Glass Furnace Castle on Left -->
+  <g filter="url(#crayon)" transform="translate(275, 485)">
+    <rect x="-155" y="-270" width="52" height="125" rx="8" fill="#D9272E" stroke="#18222C" stroke-width="5" />
+    <path d="M-130 -285 C-155 -320 -110 -355 -70 -335 C-50 -365 5 -355 16 -320" fill="#FFFFFF" stroke="#18222C" stroke-width="4" stroke-linecap="round" />
+
+    <rect x="-185" y="-175" width="370" height="390" rx="28" fill="#0B559C" stroke="#18222C" stroke-width="5.5" />
+    <!-- Crown roof -->
+    <polygon points="-185,-175 -130,-230 -75,-175 -15,-230 45,-175 110,-230 185,-175" fill="#F4D35E" stroke="#18222C" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Happy Furnace Arch -->
+    <path d="M-115 215 L-115 15 C-115 -55 115 -55 115 15 L115 215 Z" fill="url(#fireGrad)" stroke="#18222C" stroke-width="5" />
+    <!-- Cute eyes & smile on furnace -->
+    <circle cx="-36" cy="45" r="9" fill="#18222C" />
+    <circle cx="36" cy="45" r="9" fill="#18222C" />
+    <path d="M-32 76 Q0 108 32 76" stroke="#18222C" stroke-width="5.5" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Conveyor with Shiny Glass Sheets -->
+  <g filter="url(#crayon)" transform="translate(765, 675)">
+    <rect x="-320" y="0" width="600" height="36" rx="18" fill="#74B494" stroke="#18222C" stroke-width="5" />
+    <circle cx="-270" cy="18" r="10" fill="#FFFFFF" stroke="#18222C" stroke-width="3" />
+    <circle cx="-160" cy="18" r="10" fill="#FFFFFF" stroke="#18222C" stroke-width="3" />
+    <circle cx="-50" cy="18" r="10" fill="#FFFFFF" stroke="#18222C" stroke-width="3" />
+    <circle cx="60" cy="18" r="10" fill="#FFFFFF" stroke="#18222C" stroke-width="3" />
+    <circle cx="170" cy="18" r="10" fill="#FFFFFF" stroke="#18222C" stroke-width="3" />
+
+    <!-- Sparkling giant glass sheets -->
+    <polygon points="-240,0 -210,-165 40,-165 10,0" fill="url(#sheetGrad)" stroke="#18222C" stroke-width="4.5" stroke-linejoin="round" />
+    <line x1="-175" y1="-135" x2="-135" y2="-35" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+    <polygon points="45,0 75,-150 250,-150 220,0" fill="url(#sheetGrad)" stroke="#18222C" stroke-width="4.5" stroke-linejoin="round" />
+    <line x1="115" y1="-120" x2="150" y2="-30" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  <!-- Smiling Dad "Captain of the Glass Castle" -->
+  <g filter="url(#crayon)" transform="translate(755, 360)">
+    <!-- Body -->
+    <rect x="-66" y="42" width="132" height="160" rx="28" fill="#0B559C" stroke="#18222C" stroke-width="5" />
+    <!-- Red safety vest stripes -->
+    <rect x="-46" y="55" width="22" height="135" rx="6" fill="#F4D35E" stroke="#18222C" stroke-width="3" />
+    <rect x="24" y="55" width="22" height="135" rx="6" fill="#F4D35E" stroke="#18222C" stroke-width="3" />
+    <!-- Arms waving -->
+    <path d="M-66 72 L-135 28" stroke="#0B559C" stroke-width="24" stroke-linecap="round" />
+    <path d="M-66 72 L-135 28" stroke="#18222C" stroke-width="5" stroke-linecap="round" />
+    <circle cx="-142" cy="24" r="18" fill="#FAD7B8" stroke="#18222C" stroke-width="4" />
+
+    <path d="M66 72 L135 24" stroke="#0B559C" stroke-width="24" stroke-linecap="round" />
+    <circle cx="142" cy="20" r="18" fill="#FAD7B8" stroke="#18222C" stroke-width="4" />
+
+    <!-- Head -->
+    <circle cx="0" cy="-28" r="64" fill="#FAD7B8" stroke="#18222C" stroke-width="5" />
+    <!-- Rosy cheeks & smile -->
+    <circle cx="-30" cy="-16" r="10" fill="#D9272E" opacity="0.35" />
+    <circle cx="30" cy="-16" r="10" fill="#D9272E" opacity="0.35" />
+    <circle cx="-20" cy="-34" r="6" fill="#18222C" />
+    <circle cx="20" cy="-34" r="6" fill="#18222C" />
+    <path d="M-24 -6 Q0 20 24 -6" stroke="#18222C" stroke-width="5" stroke-linecap="round" fill="none" />
+
+    <!-- Blue Captain Hard Hat -->
+    <path d="M-68 -52 C-68 -118 68 -118 68 -52 Z" fill="#0B559C" stroke="#18222C" stroke-width="5" />
+    <rect x="-82" y="-56" width="164" height="16" rx="8" fill="#D9272E" stroke="#18222C" stroke-width="4.5" />
+  </g>
+</svg>

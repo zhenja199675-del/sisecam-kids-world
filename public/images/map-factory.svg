@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <linearGradient id="furnaceGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE066" />
+      <stop offset="55%" stop-color="#FF8C42" />
+      <stop offset="100%" stop-color="#D9272E" />
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#BCE0F8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0B559C" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F5F3ED" />
+
+  <g filter="url(#crayon)" opacity="0.55">
+    <ellipse cx="420" cy="115" rx="340" ry="70" fill="#DCEEFB" />
+    <ellipse cx="1180" cy="125" rx="320" ry="75" fill="#DCEEFB" />
+    <ellipse cx="300" cy="560" rx="260" ry="150" fill="#E3F2E9" />
+    <ellipse cx="850" cy="730" rx="340" ry="110" fill="#E3F2E9" />
+    <ellipse cx="1310" cy="590" rx="250" ry="145" fill="#E3F2E9" />
+  </g>
+
+  <!-- Smiling Sun -->
+  <g filter="url(#crayon)" transform="translate(115, 110)">
+    <circle cx="0" cy="0" r="52" fill="#F4D35E" stroke="#18222C" stroke-width="4" />
+    <g stroke="#F4D35E" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="-78" x2="0" y2="-62" />
+      <line x1="0" y1="62" x2="0" y2="78" />
+      <line x1="-78" y1="0" x2="-62" y2="0" />
+      <line x1="62" y1="0" x2="78" y2="0" />
+      <line x1="-55" y1="-55" x2="-44" y2="-44" />
+      <line x1="44" y1="44" x2="55" y2="55" />
+      <line x1="55" y1="-55" x2="44" y2="-44" />
+      <line x1="-44" y1="44" x2="-55" y2="55" />
+    </g>
+    <circle cx="-16" cy="-10" r="4.5" fill="#18222C" />
+    <circle cx="16" cy="-10" r="4.5" fill="#18222C" />
+    <path d="M-16 10 Q0 26 16 10" stroke="#18222C" stroke-width="4" stroke-linecap="round" fill="none" />
+  </g>
+
+  <g filter="url(#crayon)" fill="#FFFFFF" stroke="#18222C" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M520 92 C520 70 552 62 568 78 C582 54 624 58 632 82 C654 82 664 110 644 120 L526 120 C508 118 506 96 520 92 Z" />
+    <path d="M1070 86 C1070 64 1102 58 1118 74 C1132 50 1172 54 1182 78 C1202 78 1212 104 1192 114 L1076 114 C1058 112 1056 90 1070 86 Z" />
+  </g>
+
+  <!-- Winding paths -->
+  <g filter="url(#crayon)" fill="none" stroke-linecap="round">
+    <path d="M350 430 C490 420, 520 275, 680 260" stroke="#DFC89E" stroke-width="38" />
+    <path d="M350 430 C490 420, 520 275, 680 260" stroke="#18222C" stroke-width="3.5" stroke-dasharray="14 14" />
+
+    <path d="M350 480 C510 580, 620 675, 780 660" stroke="#DFC89E" stroke-width="38" />
+    <path d="M350 480 C510 580, 620 675, 780 660" stroke="#18222C" stroke-width="3.5" stroke-dasharray="14 14" />
+
+    <path d="M810 270 C980 300, 1070 420, 1210 450" stroke="#DFC89E" stroke-width="38" />
+    <path d="M810 270 C980 300, 1070 420, 1210 450" stroke="#18222C" stroke-width="3.5" stroke-dasharray="14 14" />
+
+    <path d="M940 645 C1070 620, 1130 530, 1225 485" stroke="#DFC89E" stroke-width="38" />
+    <path d="M940 645 C1070 620, 1130 530, 1225 485" stroke="#18222C" stroke-width="3.5" stroke-dasharray="14 14" />
+  </g>
+
+  <!-- Trees -->
+  <g filter="url(#crayon)" stroke="#18222C" stroke-width="3.5" stroke-linejoin="round">
+    <g transform="translate(135, 645)">
+      <rect x="-8" y="25" width="16" height="44" rx="4" fill="#9E6B47" />
+      <circle cx="0" cy="0" r="34" fill="#74B494" />
+    </g>
+    <g transform="translate(560, 455)">
+      <rect x="-7" y="22" width="14" height="36" rx="4" fill="#9E6B47" />
+      <circle cx="0" cy="0" r="28" fill="#74B494" />
+    </g>
+    <g transform="translate(1055, 225)">
+      <rect x="-7" y="20" width="14" height="36" rx="4" fill="#9E6B47" />
+      <circle cx="0" cy="0" r="26" fill="#74B494" />
+    </g>
+    <g transform="translate(1455, 685)">
+      <rect x="-8" y="22" width="16" height="40" rx="4" fill="#9E6B47" />
+      <circle cx="0" cy="0" r="32" fill="#74B494" />
+    </g>
+  </g>
+
+  <!-- LANDMARK 1 (20%, 45%): GLASS PACKAGING FACTORY & FURNACE -->
+  <g filter="url(#crayon)" transform="translate(320, 410)">
+    <rect x="-112" y="-175" width="34" height="90" rx="6" fill="#D9272E" stroke="#18222C" stroke-width="4" />
+    <rect x="-116" y="-182" width="42" height="14" rx="4" fill="#0B559C" stroke="#18222C" stroke-width="3.5" />
+    <rect x="-52" y="-158" width="32" height="75" rx="6" fill="#0B559C" stroke="#18222C" stroke-width="4" />
+    <path d="M-95 -192 C-112 -215 -80 -238 -56 -226 C-42 -248 -2 -242 8 -216 C28 -215 32 -186 12 -180" fill="#FFFFFF" stroke="#18222C" stroke-width="3.5" stroke-linecap="round" />
+
+    <path d="M-150 95 L-150 -60 L-95 -105 L-40 -60 L15 -105 L70 -60 L145 -60 L145 95 Z" fill="#0B559C" stroke="#18222C" stroke-width="4.5" stroke-linejoin="round" />
+    <rect x="42" y="-38" width="96" height="133" rx="8" fill="#D9272E" stroke="#18222C" stroke-width="4" />
+    <!-- Bottles silhouette in window -->
+    <rect x="58" y="-18" width="64" height="58" rx="6" fill="url(#glassShine)" stroke="#18222C" stroke-width="3.5" />
+    <path d="M74 36 L74 14 L78 6 L78 -4 L84 -4 L84 6 L88 14 L88 36 Z" fill="#FFFFFF" stroke="#18222C" stroke-width="2" />
+    <path d="M96 36 L96 14 L100 6 L100 -4 L106 -4 L106 6 L110 14 L110 36 Z" fill="#74B494" stroke="#18222C" stroke-width="2" />
+
+    <path d="M-112 95 L-112 12 C-112 -24 -32 -24 -32 12 L-32 95 Z" fill="url(#furnaceGlow)" stroke="#18222C" stroke-width="4" />
+    <path d="M-92 95 L-92 28 C-92 8 -52 8 -52 28 L-52 95 Z" fill="#FFE066" stroke="#D9272E" stroke-width="3" />
+    <rect x="-158" y="95" width="316" height="22" rx="10" fill="#F4D35E" stroke="#18222C" stroke-width="4" />
+  </g>
+
+  <!-- LANDMARK 2 (46%, 26%): R&D LABORATORY -->
+  <g filter="url(#crayon)" transform="translate(740, 235)">
+    <rect x="-125" y="-55" width="250" height="145" rx="20" fill="#FFFFFF" stroke="#18222C" stroke-width="4.5" />
+    <path d="M-135 -48 L0 -115 L135 -48 Z" fill="#74B494" stroke="#18222C" stroke-width="4.5" stroke-linejoin="round" />
+
+    <g transform="translate(0, -112) rotate(-20)">
+      <rect x="-7" y="22" width="14" height="34" rx="6" fill="#0B559C" stroke="#18222C" stroke-width="3.5" />
+      <circle cx="0" cy="0" r="28" fill="#EBF4FA" stroke="#18222C" stroke-width="4" />
+    </g>
+
+    <g transform="translate(-62, 16)">
+      <path d="M-12 -32 L12 -32 L8 -8 L28 32 C31 40 25 46 16 46 L-16 46 C-25 46 -31 40 -28 32 L-8 -8 Z" fill="#F4D35E" stroke="#18222C" stroke-width="3.5" />
+    </g>
+    <g transform="translate(0, 18)">
+      <path d="M-16 44 L-16 2 L-8 -12 L-8 -34 L8 -34 L8 -12 L16 2 L16 44 Z" fill="url(#glassShine)" stroke="#18222C" stroke-width="3.5" />
+    </g>
+    <g transform="translate(65, 16)">
+      <path d="M-10 -32 L10 -32 L7 -8 L26 32 C29 40 23 46 15 46 L-15 46 C-23 46 -29 40 -26 32 L-7 -8 Z" fill="#D9272E" stroke="#18222C" stroke-width="3.5" />
+    </g>
+  </g>
+
+  <!-- LANDMARK 3 (54%, 72%): BOTTLE & JAR OPTICAL INSPECTION -->
+  <g filter="url(#crayon)" transform="translate(865, 645)">
+    <rect x="-145" y="-85" width="290" height="175" rx="22" fill="#FFFFFF" stroke="#18222C" stroke-width="4.5" />
+    <rect x="-145" y="-85" width="290" height="36" rx="14" fill="#0B559C" stroke="#18222C" stroke-width="4.5" />
+
+    <!-- Inspection spotlight -->
+    <polygon points="-25,-49 25,-49 115,48 -115,48" fill="#F4D35E" opacity="0.52" />
+    <circle cx="0" cy="-49" r="14" fill="#F4D35E" stroke="#18222C" stroke-width="3.5" />
+
+    <!-- Conveyor & sparkling glass bottles/jars -->
+    <rect x="-120" y="48" width="240" height="22" rx="10" fill="#18222C" />
+    <g transform="translate(-70, 48)">
+      <path d="M-16 0 L-16 -46 L-8 -62 L-8 -82 L8 -82 L8 -62 L16 -46 L16 0 Z" fill="url(#glassShine)" stroke="#18222C" stroke-width="3.5" />
+    </g>
+    <g transform="translate(0, 48)">
+      <path d="M-18 0 L-18 -48 L-9 -65 L-9 -86 L9 -86 L9 -65 L18 -48 L18 0 Z" fill="#74B494" stroke="#18222C" stroke-width="3.5" />
+      <path d="M0 -42 L3 -34 L11 -31 L3 -28 L0 -20 L-3 -28 L-11 -31 L-3 -34 Z" fill="#FFFFFF" />
+    </g>
+    <g transform="translate(70, 48)">
+      <rect x="-22" y="-58" width="44" height="58" rx="10" fill="#F4D35E" fill-opacity="0.7" stroke="#18222C" stroke-width="3.5" />
+      <rect x="-16" y="-68" width="32" height="10" rx="4" fill="#D9272E" stroke="#18222C" stroke-width="3" />
+    </g>
+  </g>
+
+  <!-- LANDMARK 4 (82%, 49%): B2B PALLETIZED GLASS PACKAGING LOGISTICS -->
+  <g filter="url(#crayon)" transform="translate(1310, 440)">
+    <rect x="45" y="-155" width="75" height="145" rx="8" fill="#EBF4FA" stroke="#18222C" stroke-width="4" />
+    <rect x="-15" y="-120" width="55" height="110" rx="8" fill="#F4D35E" stroke="#18222C" stroke-width="4" />
+
+    <rect x="-175" y="75" width="335" height="28" rx="14" fill="#18222C" opacity="0.14" />
+
+    <g transform="translate(-15, 22)">
+      <!-- Flatbed carrying wrapped pallets of glass bottles -->
+      <rect x="-135" y="4" width="195" height="28" rx="8" fill="#0B559C" stroke="#18222C" stroke-width="4" />
+      <!-- Pallet 1 -->
+      <rect x="-120" y="-76" width="78" height="80" rx="8" fill="url(#glassShine)" stroke="#18222C" stroke-width="3.5" />
+      <path d="M-104 -20 L-104 -54 L-99 -62 L-93 -62 L-88 -54 L-88 -20 Z" fill="#74B494" stroke="#18222C" stroke-width="2" />
+      <path d="M-76 -20 L-76 -54 L-71 -62 L-65 -62 L-60 -54 L-60 -20 Z" fill="#74B494" stroke="#18222C" stroke-width="2" />
+      <!-- Pallet 2 -->
+      <rect x="-32" y="-76" width="78" height="80" rx="8" fill="url(#glassShine)" stroke="#18222C" stroke-width="3.5" />
+      <path d="M-16 -20 L-16 -54 L-11 -62 L-5 -62 L0 -54 L0 -20 Z" fill="#F4D35E" stroke="#18222C" stroke-width="2" />
+      <path d="M12 -20 L12 -54 L17 -62 L23 -62 L28 -54 L28 -20 Z" fill="#F4D35E" stroke="#18222C" stroke-width="2" />
+
+      <!-- Red Truck Cab -->
+      <path d="M62 32 L62 -44 L106 -44 L132 -12 L132 32 Z" fill="#D9272E" stroke="#18222C" stroke-width="4" stroke-linejoin="round" />
+      <polygon points="74,-34 102,-34 120,-10 74,-10" fill="#EBF4FA" stroke="#18222C" stroke-width="3" />
+
+      <circle cx="-95" cy="36" r="21" fill="#18222C" />
+      <circle cx="-95" cy="36" r="9" fill="#FFFFFF" />
+      <circle cx="-35" cy="36" r="21" fill="#18222C" />
+      <circle cx="-35" cy="36" r="9" fill="#FFFFFF" />
+      <circle cx="102" cy="36" r="21" fill="#18222C" />
+      <circle cx="102" cy="36" r="9" fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>
