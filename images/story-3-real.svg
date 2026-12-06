@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bayBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#072B4F" />
+      <stop offset="65%" stop-color="#0B559C" />
+      <stop offset="100%" stop-color="#143A61" />
+    </linearGradient>
+    <linearGradient id="clearBottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#9BD3F7" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#0B559C" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="greenBottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BCE8D4" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#74B494" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#1E5F44" stop-opacity="0.82" />
+    </linearGradient>
+    <linearGradient id="scanLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9272E" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#D9272E" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bayBg)" />
+
+  <!-- Overhead Optical Inspection Bridge -->
+  <rect x="130" y="95" width="940" height="28" rx="14" fill="#EBF4FA" />
+  <rect x="220" y="123" width="14" height="580" fill="#EBF4FA" fill-opacity="0.28" />
+  <rect x="966" y="123" width="14" height="580" fill="#EBF4FA" fill-opacity="0.28" />
+
+  <!-- Vision Sensor Head -->
+  <rect x="330" y="140" width="540" height="34" rx="10" fill="#18222C" stroke="#EBF4FA" stroke-width="2.5" />
+  <circle cx="420" cy="157" r="7" fill="#D9272E" />
+  <circle cx="600" cy="157" r="7" fill="#74B494" />
+  <circle cx="780" cy="157" r="7" fill="#D9272E" />
+  <polygon points="370,174 830,174 910,490 290,490" fill="url(#scanLight)" />
+
+  <!-- Precision Calibration Grid Backdrop -->
+  <g stroke="#EBF4FA" stroke-opacity="0.26" stroke-width="2">
+    <rect x="245" y="250" width="710" height="390" rx="16" fill="#062240" fill-opacity="0.58" />
+    <line x1="245" y1="330" x2="955" y2="330" />
+    <line x1="245" y1="410" x2="955" y2="410" />
+    <line x1="245" y1="490" x2="955" y2="490" />
+    <line x1="245" y1="570" x2="955" y2="570" />
+    <line x1="420" y1="250" x2="420" y2="640" />
+    <line x1="600" y1="250" x2="600" y2="640" />
+    <line x1="780" y1="250" x2="780" y2="640" />
+  </g>
+
+  <!-- Stainless Steel Bottle Inspection Conveyor -->
+  <rect x="140" y="640" width="920" height="46" rx="12" fill="#EBF4FA" />
+  <rect x="140" y="686" width="920" height="214" fill="#062240" />
+
+  <!-- Precision Glass Bottles Under Inspection -->
+  <g transform="translate(360, 640)">
+    <path d="M-48 0 L-48 -185 L-22 -240 L-22 -305 L22 -305 L22 -240 L48 -185 L48 0 Z" fill="url(#clearBottle)" stroke="#FFFFFF" stroke-width="3.5" />
+    <line x1="-24" y1="-165" x2="-24" y2="-35" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7" stroke-linecap="round" />
+  </g>
+
+  <g transform="translate(600, 640)">
+    <path d="M-54 0 L-54 -205 L-24 -268 L-24 -340 L24 -340 L24 -268 L54 -205 L54 0 Z" fill="url(#greenBottle)" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="-26" y1="-185" x2="-26" y2="-40" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.65" stroke-linecap="round" />
+    <!-- Optical target reticle -->
+    <g stroke="#74B494" stroke-width="3">
+      <circle cx="0" cy="-120" r="46" fill="none" />
+      <line x1="-62" y1="-120" x2="-34" y2="-120" />
+      <line x1="34" y1="-120" x2="62" y2="-120" />
+      <line x1="0" y1="-182" x2="0" y2="-154" />
+      <line x1="0" y1="-86" x2="0" y2="-58" />
+    </g>
+    <circle cx="0" cy="-120" r="8" fill="#74B494" />
+  </g>
+
+  <g transform="translate(840, 640)">
+    <rect x="-56" y="-210" width="112" height="210" rx="22" fill="url(#clearBottle)" stroke="#FFFFFF" stroke-width="3.5" />
+    <rect x="-42" y="-242" width="84" height="32" rx="6" fill="#0B559C" stroke="#EBF4FA" stroke-width="3" />
+    <line x1="-30" y1="-175" x2="-30" y2="-40" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.7" stroke-linecap="round" />
+  </g>
+</svg>
